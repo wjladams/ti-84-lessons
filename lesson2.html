@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 2: Graphing Functions - TI-84 CE Plus</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .calculator-screen {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+        .button {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 2px;
+            display: inline-block;
+        }
+        .exercise {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #3498db;
+        }
+        .further-reading {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #e74c3c;
+        }
+        .navigation {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .nav-link {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0 10px;
+        }
+        .nav-link:hover {
+            background-color: #2980b9;
+        }
+        .math {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+        .key-sequence {
+            background-color: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        .graph-description {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lesson 2: Graphing Functions and Basic Analysis</h1>
+        
+        <div class="navigation">
+            <a href="lesson1.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="lesson3.html" class="nav-link">Next Lesson →</a>
+        </div>
+
+        <h2>Learning Objectives</h2>
+        <p>By the end of this lesson, you will be able to:</p>
+        <ul>
+            <li>Enter and graph functions in Y= editor</li>
+            <li>Adjust the viewing window for optimal display</li>
+            <li>Use trace and zoom features to analyze graphs</li>
+            <li>Find intercepts and other key points</li>
+            <li>Graph multiple functions simultaneously</li>
+        </ul>
+
+        <h2>Entering Functions in the Y= Editor</h2>
+        
+        <p>The Y= editor is where you enter functions to be graphed. Let's start with some basic functions:</p>
+
+        <div class="exercise">
+            <h4>Exercise 2.1: Basic Function Entry</h4>
+            <ol>
+                <li>Press <span class="key-sequence">Y=</span> to access the function editor</li>
+                <li>Clear any existing functions by highlighting them and pressing <span class="key-sequence">CLEAR</span></li>
+                <li>Enter the following functions:
+                    <ul>
+                        <li>Y₁ = x² (press <span class="key-sequence">X,T,θ,n</span> <span class="key-sequence">x²</span>)</li>
+                        <li>Y₂ = 2x + 1 (press <span class="key-sequence">2</span> <span class="key-sequence">X,T,θ,n</span> <span class="key-sequence">+</span> <span class="key-sequence">1</span>)</li>
+                        <li>Y₃ = sin(x) (press <span class="key-sequence">SIN</span> <span class="key-sequence">X,T,θ,n</span> <span class="key-sequence">)</span>)</li>
+                    </ul>
+                </li>
+                <li>Press <span class="key-sequence">GRAPH</span> to display all three functions</li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Expected Result:</strong> You should see a parabola (x²), a straight line (2x+1), and a sine wave. The functions may appear compressed or stretched depending on your current window settings.
+            </div>
+        </div>
+
+        <h2>Adjusting the Viewing Window</h2>
+        
+        <p>The viewing window determines what portion of the coordinate plane you see. Let's learn to adjust it:</p>
+
+        <div class="exercise">
+            <h4>Exercise 2.2: Window Settings</h4>
+            <ol>
+                <li>Press <span class="key-sequence">WINDOW</span> to access window settings</li>
+                <li>Set the following values for a standard view:
+                    <ul>
+                        <li>Xmin = -10</li>
+                        <li>Xmax = 10</li>
+                        <li>Xscl = 1</li>
+                        <li>Ymin = -10</li>
+                        <li>Ymax = 10</li>
+                        <li>Yscl = 1</li>
+                    </ul>
+                </li>
+                <li>Press <span class="key-sequence">GRAPH</span> to see the updated view</li>
+            </ol>
+            
+            <p><strong>Quick Window Options:</strong></p>
+            <ul>
+                <li><span class="key-sequence">ZOOM</span> <span class="key-sequence">6</span> - Standard window (-10 to 10)</li>
+                <li><span class="key-sequence">ZOOM</span> <span class="key-sequence">0</span> - Fit to screen</li>
+                <li><span class="key-sequence">ZOOM</span> <span class="key-sequence">3</span> - Zoom out</li>
+                <li><span class="key-sequence">ZOOM</span> <span class="key-sequence">2</span> - Zoom in</li>
+            </ul>
+        </div>
+
+        <h2>Using Trace to Explore Functions</h2>
+        
+        <p>The trace feature allows you to move along a function and see exact coordinates:</p>
+
+        <div class="exercise">
+            <h4>Exercise 2.3: Trace Practice</h4>
+            <ol>
+                <li>Make sure only Y₁ = x² is active (press <span class="key-sequence">Y=</span> and turn off Y₂ and Y₃ by moving cursor to the = sign and pressing <span class="key-sequence">ENTER</span>)</li>
+                <li>Press <span class="key-sequence">GRAPH</span> to display the parabola</li>
+                <li>Press <span class="key-sequence">TRACE</span> to activate trace mode</li>
+                <li>Use the left and right arrow keys to move along the curve</li>
+                <li>Find the vertex (minimum point) of the parabola</li>
+                <li>Note the coordinates displayed at the bottom of the screen</li>
+            </ol>
+            
+            <div class="calculator-screen">
+                X=0    Y=0<br>
+                y=x²
+            </div>
+            
+            <p><strong>Trace Tips:</strong></p>
+            <ul>
+                <li>Use <span class="key-sequence">2nd</span> <span class="key-sequence">TRACE</span> for additional trace options</li>
+                <li>Press a number to jump to a specific x-value</li>
+                <li>Use <span class="key-sequence">↑</span> and <span class="key-sequence">↓</span> to switch between functions</li>
+            </ul>
+        </div>
+
+        <h2>Finding Intercepts and Key Points</h2>
+        
+        <p>Your calculator can automatically find x-intercepts, y-intercepts, and other important points:</p>
+
+        <div class="exercise">
+            <h4>Exercise 2.4: Finding Intercepts</h4>
+            <p>Graph Y₁ = x² - 4 and find its intercepts:</p>
+            
+            <ol>
+                <li>Enter Y₁ = x² - 4 in the Y= editor</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Find the x-intercepts (zeros):
+                    <ul>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">TRACE</span></li>
+                        <li>Select <span class="key-sequence">2:zero</span></li>
+                        <li>Move cursor left of the first intercept and press <span class="key-sequence">ENTER</span></li>
+                        <li>Move cursor right of the first intercept and press <span class="key-sequence">ENTER</span></li>
+                        <li>Press <span class="key-sequence">ENTER</span> again to find the zero</li>
+                    </ul>
+                </li>
+                <li>Repeat for the second x-intercept</li>
+                <li>Find the y-intercept by pressing <span class="key-sequence">TRACE</span> and entering x = 0</li>
+            </ol>
+            
+            <div class="calculator-screen">
+                Zero<br>
+                X=-2    Y=0
+            </div>
+        </div>
+
+        <h2>Graphing Multiple Functions</h2>
+        
+        <p>You can graph multiple functions simultaneously to compare them:</p>
+
+        <div class="exercise">
+            <h4>Exercise 2.5: Multiple Functions</h4>
+            <p>Graph the following functions and observe their relationships:</p>
+            
+            <ol>
+                <li>Enter these functions in the Y= editor:
+                    <ul>
+                        <li>Y₁ = x²</li>
+                        <li>Y₂ = x² + 2</li>
+                        <li>Y₃ = x² - 3</li>
+                    </ul>
+                </li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Use <span class="key-sequence">TRACE</span> and arrow keys to switch between functions</li>
+                <li>Observe how adding or subtracting constants shifts the parabola vertically</li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Analysis:</strong> Notice that Y₂ = x² + 2 is the same as Y₁ = x² but shifted up 2 units. Y₃ = x² - 3 is shifted down 3 units. This demonstrates vertical translations of functions.
+            </div>
+        </div>
+
+        <h2>Zoom and Pan Features</h2>
+        
+        <p>Advanced zoom features help you examine specific regions of your graph:</p>
+
+        <div class="exercise">
+            <h4>Exercise 2.6: Zoom Features</h4>
+            <ol>
+                <li>Graph Y₁ = sin(x) with a standard window</li>
+                <li>Use <span class="key-sequence">ZOOM</span> <span class="key-sequence">7</span> (ZTrig) for a trigonometric window</li>
+                <li>Try <span class="key-sequence">ZOOM</span> <span class="key-sequence">1</span> (ZBox) to create a custom zoom box:
+                    <ul>
+                        <li>Move cursor to one corner of desired area</li>
+                        <li>Press <span class="key-sequence">ENTER</span></li>
+                        <li>Move cursor to opposite corner</li>
+                        <li>Press <span class="key-sequence">ENTER</span></li>
+                    </ul>
+                </li>
+                <li>Use <span class="key-sequence">ZOOM</span> <span class="key-sequence">4</span> (ZDecimal) for a decimal-friendly window</li>
+            </ol>
+        </div>
+
+        <div class="further-reading">
+            <h2>Further Reading: Real-World Application</h2>
+            <h3>Projectile Motion Analysis</h3>
+            <p>Use graphing to analyze the trajectory of a projectile, demonstrating how mathematics applies to physics.</p>
+            
+            <h4>Background</h4>
+            <p>The height of a projectile launched with initial velocity v₀ at angle θ is given by:</p>
+            <p><span class="math">h(t) = v₀ sin(θ) t - ½gt²</span></p>
+            <p>Where g = 9.8 m/s² (acceleration due to gravity)</p>
+
+            <h4>Exercise</h4>
+            <p>A ball is thrown with initial velocity 20 m/s at 30° angle. Graph its height over time:</p>
+            
+            <ol>
+                <li>Calculate the initial vertical velocity: v₀ sin(30°) = 20 × 0.5 = 10 m/s</li>
+                <li>Enter the height function: Y₁ = 10X - 4.9X²</li>
+                <li>Set appropriate window:
+                    <ul>
+                        <li>Xmin = 0, Xmax = 3</li>
+                        <li>Ymin = 0, Ymax = 6</li>
+                    </ul>
+                </li>
+                <li>Graph the function</li>
+                <li>Use trace to find:
+                    <ul>
+                        <li>Maximum height (vertex)</li>
+                        <li>Time when ball hits ground (x-intercept)</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="calculator-screen">
+                Maximum<br>
+                X=1.02    Y=5.10
+            </div>
+            
+            <p><strong>Analysis Questions:</strong></p>
+            <ul>
+                <li>What is the maximum height reached?</li>
+                <li>How long is the ball in the air?</li>
+                <li>At what time does the ball reach half its maximum height?</li>
+            </ul>
+            
+            <p><strong>Extension:</strong> Try different launch angles (45°, 60°) and compare the trajectories. Which angle gives the maximum range?</p>
+        </div>
+
+        <div class="navigation">
+            <a href="lesson1.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="lesson3.html" class="nav-link">Next Lesson →</a>
+        </div>
+    </div>
+</body>
+</html>

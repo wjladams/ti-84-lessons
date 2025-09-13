@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 4: Advanced Graphing - TI-84 CE Plus</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .calculator-screen {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+        .button {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 2px;
+            display: inline-block;
+        }
+        .exercise {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #3498db;
+        }
+        .further-reading {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #e74c3c;
+        }
+        .navigation {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .nav-link {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0 10px;
+        }
+        .nav-link:hover {
+            background-color: #2980b9;
+        }
+        .math {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+        .key-sequence {
+            background-color: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        .graph-description {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 10px 0;
+        }
+        .mode-info {
+            background-color: #d1ecf1;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #17a2b8;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lesson 4: Advanced Graphing and Analysis Tools</h1>
+        
+        <div class="navigation">
+            <a href="lesson3.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="lesson5.html" class="nav-link">Next Lesson →</a>
+        </div>
+
+        <h2>Learning Objectives</h2>
+        <p>By the end of this lesson, you will be able to:</p>
+        <ul>
+            <li>Graph parametric equations</li>
+            <li>Create polar coordinate graphs</li>
+            <li>Use advanced analysis tools (minimum, maximum, derivatives)</li>
+            <li>Graph piecewise functions</li>
+            <li>Create and analyze scatter plots</li>
+        </ul>
+
+        <h2>Parametric Equations</h2>
+        
+        <p>Parametric equations describe curves using separate equations for x and y coordinates as functions of a parameter t:</p>
+
+        <div class="exercise">
+            <h4>Exercise 4.1: Basic Parametric Graphing</h4>
+            <ol>
+                <li>Set the calculator to parametric mode:
+                    <ul>
+                        <li>Press <span class="key-sequence">MODE</span></li>
+                        <li>Select <span class="key-sequence">4:Par</span></li>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">QUIT</span></li>
+                    </ul>
+                </li>
+                <li>Enter parametric equations for a circle:
+                    <ul>
+                        <li>X₁T = 3cos(T)</li>
+                        <li>Y₁T = 3sin(T)</li>
+                    </ul>
+                </li>
+                <li>Set the T window: Tmin = 0, Tmax = 2π, Tstep = π/24</li>
+                <li>Set the viewing window: Xmin = -5, Xmax = 5, Ymin = -5, Ymax = 5</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Result:</strong> You should see a circle with radius 3 centered at the origin. The parameter T represents the angle, and as T goes from 0 to 2π, the point traces out the complete circle.
+            </div>
+        </div>
+
+        <div class="exercise">
+            <h4>Exercise 4.2: Parametric Ellipse</h4>
+            <p>Graph an ellipse using parametric equations:</p>
+            
+            <ol>
+                <li>Enter these parametric equations:
+                    <ul>
+                        <li>X₁T = 4cos(T)</li>
+                        <li>Y₁T = 2sin(T)</li>
+                    </ul>
+                </li>
+                <li>Use the same T window as before</li>
+                <li>Set viewing window: Xmin = -5, Xmax = 5, Ymin = -3, Ymax = 3</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Analysis:</strong> This creates an ellipse with horizontal radius 4 and vertical radius 2. Notice how the x-coordinate varies from -4 to 4, while the y-coordinate varies from -2 to 2.
+            </div>
+        </div>
+
+        <h2>Polar Coordinates</h2>
+        
+        <p>Polar coordinates represent points using distance from origin (r) and angle (θ):</p>
+
+        <div class="exercise">
+            <h4>Exercise 4.3: Polar Graphing</h4>
+            <ol>
+                <li>Set the calculator to polar mode:
+                    <ul>
+                        <li>Press <span class="key-sequence">MODE</span></li>
+                        <li>Select <span class="key-sequence">5:Pol</span></li>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">QUIT</span></li>
+                    </ul>
+                </li>
+                <li>Enter polar equations:
+                    <ul>
+                        <li>r₁ = 3 (circle)</li>
+                        <li>r₂ = 2θ (spiral)</li>
+                        <li>r₃ = 3cos(2θ) (rose curve)</li>
+                    </ul>
+                </li>
+                <li>Set θ window: θmin = 0, θmax = 2π, θstep = π/24</li>
+                <li>Set viewing window: Xmin = -5, Xmax = 5, Ymin = -5, Ymax = 5</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Observations:</strong>
+                <ul>
+                    <li>r₁ = 3: A circle with radius 3</li>
+                    <li>r₂ = 2θ: An Archimedean spiral</li>
+                    <li>r₃ = 3cos(2θ): A four-petaled rose curve</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Advanced Analysis Tools</h2>
+        
+        <p>Your calculator has powerful tools for analyzing functions:</p>
+
+        <div class="exercise">
+            <h4>Exercise 4.4: Finding Extrema</h4>
+            <p>Return to function mode and find the maximum and minimum of f(x) = x³ - 3x² + 2:</p>
+            
+            <ol>
+                <li>Set mode back to function: <span class="key-sequence">MODE</span> <span class="key-sequence">1:Func</span></li>
+                <li>Enter Y₁ = X³ - 3X² + 2</li>
+                <li>Set window: Xmin = -2, Xmax = 4, Ymin = -5, Ymax = 5</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Find the local maximum:
+                    <ul>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">TRACE</span></li>
+                        <li>Select <span class="key-sequence">4:maximum</span></li>
+                        <li>Set left bound (move cursor left of the peak)</li>
+                        <li>Set right bound (move cursor right of the peak)</li>
+                        <li>Press <span class="key-sequence">ENTER</span> to find the maximum</li>
+                    </ul>
+                </li>
+                <li>Find the local minimum using <span class="key-sequence">3:minimum</span></li>
+            </ol>
+            
+            <div class="calculator-screen">
+                Maximum<br>
+                X=0    Y=2<br>
+                <br>
+                Minimum<br>
+                X=2    Y=-2
+            </div>
+        </div>
+
+        <div class="exercise">
+            <h4>Exercise 4.5: Numerical Derivatives</h2>
+            <p>Use the calculator to find the derivative of f(x) = x² at x = 3:</p>
+            
+            <ol>
+                <li>Enter Y₁ = X²</li>
+                <li>Press <span class="key-sequence">MATH</span></li>
+                <li>Select <span class="key-sequence">8:nDeriv(</span></li>
+                <li>Enter: nDeriv(X², X, 3)</li>
+                <li>Press <span class="key-sequence">ENTER</span></li>
+            </ol>
+            
+            <div class="calculator-screen">
+                nDeriv(X²,X,3)<br>6
+            </div>
+            
+            <p><strong>Verification:</strong> The derivative of x² is 2x, so at x = 3, the derivative is 2(3) = 6.</p>
+        </div>
+
+        <h2>Piecewise Functions</h2>
+        
+        <p>Graph functions that have different definitions on different intervals:</p>
+
+        <div class="exercise">
+            <h4>Exercise 4.6: Graphing Piecewise Functions</h4>
+            <p>Graph the piecewise function:</p>
+            <p><span class="math">f(x) = { x² if x < 0, 2x + 1 if x ≥ 0 }</span></p>
+            
+            <ol>
+                <li>Enter the function using logical operators:
+                    <ul>
+                        <li>Y₁ = (X<0)X² + (X≥0)(2X+1)</li>
+                    </ul>
+                </li>
+                <li>Set window: Xmin = -3, Xmax = 3, Ymin = -2, Ymax = 8</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Explanation:</strong> The expression (X<0)X² evaluates to X² when X<0 and 0 otherwise. Similarly, (X≥0)(2X+1) evaluates to 2X+1 when X≥0 and 0 otherwise. Adding them gives the piecewise function.
+            </div>
+        </div>
+
+        <h2>Scatter Plots and Data Analysis</h2>
+        
+        <p>Create scatter plots and analyze data relationships:</p>
+
+        <div class="exercise">
+            <h4>Exercise 4.7: Creating Scatter Plots</h4>
+            <p>Create a scatter plot for the data points: (1,2), (2,4), (3,6), (4,8), (5,10)</p>
+            
+            <ol>
+                <li>Press <span class="key-sequence">STAT</span> <span class="key-sequence">1:Edit</span></li>
+                <li>Enter x-values in L₁: 1, 2, 3, 4, 5</li>
+                <li>Enter y-values in L₂: 2, 4, 6, 8, 10</li>
+                <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">Y=</span> to access STAT PLOT</li>
+                <li>Select <span class="key-sequence">1:Plot1</span> and turn it on</li>
+                <li>Set Type to scatter plot (first option)</li>
+                <li>Set Xlist to L₁ and Ylist to L₂</li>
+                <li>Press <span class="key-sequence">ZOOM</span> <span class="key-sequence">9:ZoomStat</span></li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Result:</strong> You should see five points that appear to lie on a straight line. This suggests a linear relationship between x and y.
+            </div>
+        </div>
+
+        <h2>Function Transformations</h2>
+        
+        <p>Explore how changing parameters affects function graphs:</p>
+
+        <div class="exercise">
+            <h4>Exercise 4.8: Transformations</h4>
+            <p>Graph variations of the basic function f(x) = x²:</p>
+            
+            <ol>
+                <li>Enter these functions:
+                    <ul>
+                        <li>Y₁ = X² (original)</li>
+                        <li>Y₂ = (X-2)² (shifted right 2)</li>
+                        <li>Y₃ = X² + 3 (shifted up 3)</li>
+                        <li>Y₄ = 2X² (stretched vertically)</li>
+                        <li>Y₅ = -X² (reflected over x-axis)</li>
+                    </ul>
+                </li>
+                <li>Set window: Xmin = -5, Xmax = 5, Ymin = -5, Ymax = 10</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Use <span class="key-sequence">TRACE</span> to compare the functions</li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Transformations Observed:</strong>
+                <ul>
+                    <li>Y₂: Horizontal shift right by 2 units</li>
+                    <li>Y₃: Vertical shift up by 3 units</li>
+                    <li>Y₄: Vertical stretch by factor of 2</li>
+                    <li>Y₅: Reflection over the x-axis</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="further-reading">
+            <h2>Further Reading: Real-World Application</h2>
+            <h3>Lissajous Figures and Oscilloscope Patterns</h3>
+            <p>Create Lissajous figures using parametric equations, demonstrating how these patterns appear in electronics and physics.</p>
+            
+            <h4>Background</h4>
+            <p>Lissajous figures are patterns created when two sinusoidal waves are plotted against each other. They're commonly seen on oscilloscopes when analyzing electronic signals.</p>
+            
+            <h4>Mathematical Model</h4>
+            <p>Lissajous figures are created by parametric equations:</p>
+            <p><span class="math">x(t) = A sin(at + δ)</span></p>
+            <p><span class="math">y(t) = B sin(bt)</span></p>
+            <p>Where A, B are amplitudes, a, b are frequencies, and δ is a phase shift.</p>
+
+            <h4>Exercise</h4>
+            <p>Create different Lissajous figures by varying the frequency ratio a/b:</p>
+            
+            <ol>
+                <li>Set calculator to parametric mode</li>
+                <li>For a 1:1 ratio (circle/ellipse):
+                    <ul>
+                        <li>X₁T = 3sin(T)</li>
+                        <li>Y₁T = 3sin(T + π/4)</li>
+                    </ul>
+                </li>
+                <li>For a 2:1 ratio (figure-8):
+                    <ul>
+                        <li>X₁T = 3sin(2T)</li>
+                        <li>Y₁T = 3sin(T)</li>
+                    </ul>
+                </li>
+                <li>For a 3:2 ratio (complex pattern):
+                    <ul>
+                        <li>X₁T = 3sin(3T)</li>
+                        <li>Y₁T = 3sin(2T)</li>
+                    </ul>
+                </li>
+                <li>Set T window: Tmin = 0, Tmax = 4π, Tstep = π/24</li>
+                <li>Use square window: <span class="key-sequence">ZOOM</span> <span class="key-sequence">5:ZSquare</span></li>
+            </ol>
+            
+            <div class="graph-description">
+                <strong>Real-World Applications:</strong>
+                <ul>
+                    <li>Oscilloscopes use Lissajous figures to measure frequency and phase relationships</li>
+                    <li>In physics, they represent the motion of coupled oscillators</li>
+                    <li>In electronics, they help analyze signal quality and distortion</li>
+                </ul>
+            </div>
+            
+            <p><strong>Analysis Questions:</strong></p>
+            <ul>
+                <li>What happens when the frequency ratio is rational vs. irrational?</li>
+                <li>How does the phase shift affect the pattern?</li>
+                <li>What would you see if the amplitudes were different?</li>
+            </ul>
+            
+            <p><strong>Extension:</strong> Try creating Lissajous figures with different phase shifts and amplitude ratios. Can you predict what pattern will emerge before graphing?</p>
+        </div>
+
+        <div class="navigation">
+            <a href="lesson3.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="lesson5.html" class="nav-link">Next Lesson →</a>
+        </div>
+    </div>
+</body>
+</html>

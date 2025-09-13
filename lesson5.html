@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 5: Solving Equations - TI-84 CE Plus</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .calculator-screen {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+        .button {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 2px;
+            display: inline-block;
+        }
+        .exercise {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #3498db;
+        }
+        .further-reading {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #e74c3c;
+        }
+        .navigation {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .nav-link {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0 10px;
+        }
+        .nav-link:hover {
+            background-color: #2980b9;
+        }
+        .math {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+        .key-sequence {
+            background-color: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        .solution-box {
+            background-color: #d4edda;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+            margin: 10px 0;
+        }
+        .method-comparison {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lesson 5: Solving Equations and Systems</h1>
+        
+        <div class="navigation">
+            <a href="lesson4.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="lesson6.html" class="nav-link">Next Lesson →</a>
+        </div>
+
+        <h2>Learning Objectives</h2>
+        <p>By the end of this lesson, you will be able to:</p>
+        <ul>
+            <li>Solve linear and quadratic equations using the solver</li>
+            <li>Find roots of functions graphically and numerically</li>
+            <li>Solve systems of linear equations</li>
+            <li>Use the polynomial root finder</li>
+            <li>Solve equations with multiple solutions</li>
+        </ul>
+
+        <h2>Using the Equation Solver</h2>
+        
+        <p>The TI-84 CE Plus has a built-in equation solver that can find solutions to many types of equations:</p>
+
+        <div class="exercise">
+            <h4>Exercise 5.1: Basic Equation Solving</h4>
+            <p>Solve the equation 2x + 5 = 13:</p>
+            
+            <ol>
+                <li>Press <span class="key-sequence">MATH</span></li>
+                <li>Select <span class="key-sequence">0:Solver</span></li>
+                <li>Enter the equation: 2X + 5 = 13</li>
+                <li>Press <span class="key-sequence">ENTER</span></li>
+                <li>Set a guess for X (try 5)</li>
+                <li>Press <span class="key-sequence">ALPHA</span> <span class="key-sequence">ENTER</span> to solve</li>
+            </ol>
+            
+            <div class="calculator-screen">
+                EQUATION SOLVER<br>
+                eqn:0=2X+5-13<br>
+                X=4<br>
+                left-rt=0
+            </div>
+            
+            <div class="solution-box">
+                <strong>Solution:</strong> X = 4. The "left-rt=0" confirms that both sides of the equation are equal when X = 4.
+            </div>
+        </div>
+
+        <div class="exercise">
+            <h4>Exercise 5.2: Quadratic Equation</h4>
+            <p>Solve the quadratic equation x² - 5x + 6 = 0:</p>
+            
+            <ol>
+                <li>Access the solver: <span class="key-sequence">MATH</span> <span class="key-sequence">0:Solver</span></li>
+                <li>Enter: X² - 5X + 6 = 0</li>
+                <li>Press <span class="key-sequence">ENTER</span></li>
+                <li>Try different guesses to find both solutions:
+                    <ul>
+                        <li>Guess X = 1 → Solution: X = 2</li>
+                        <li>Guess X = 4 → Solution: X = 3</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="solution-box">
+                <strong>Solutions:</strong> X = 2 and X = 3. You can verify by substituting back into the original equation.
+            </div>
+        </div>
+
+        <h2>Graphical Root Finding</h2>
+        
+        <p>Graphing provides a visual way to find solutions and can help identify multiple roots:</p>
+
+        <div class="exercise">
+            <h4>Exercise 5.3: Finding Roots Graphically</h4>
+            <p>Find the roots of f(x) = x³ - 6x² + 11x - 6:</p>
+            
+            <ol>
+                <li>Enter Y₁ = X³ - 6X² + 11X - 6</li>
+                <li>Set window: Xmin = -1, Xmax = 5, Ymin = -5, Ymax = 5</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Find each root using the zero feature:
+                    <ul>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">TRACE</span></li>
+                        <li>Select <span class="key-sequence">2:zero</span></li>
+                        <li>Set bounds around each x-intercept</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="calculator-screen">
+                Zero<br>
+                X=1    Y=0<br>
+                <br>
+                Zero<br>
+                X=2    Y=0<br>
+                <br>
+                Zero<br>
+                X=3    Y=0
+            </div>
+            
+            <div class="solution-box">
+                <strong>Roots:</strong> X = 1, X = 2, and X = 3. This cubic function has three real roots.
+            </div>
+        </div>
+
+        <h2>Systems of Linear Equations</h2>
+        
+        <p>Solve systems of linear equations using matrices:</p>
+
+        <div class="exercise">
+            <h4>Exercise 5.4: 2×2 System</h4>
+            <p>Solve the system:</p>
+            <p><span class="math">2x + 3y = 7</span></p>
+            <p><span class="math">x - y = 1</span></p>
+            
+            <ol>
+                <li>Set up the coefficient matrix:
+                    <ul>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">MATRIX</span></li>
+                        <li>Select <span class="key-sequence">1:[A]</span></li>
+                        <li>Set dimensions to 2×2</li>
+                        <li>Enter coefficients: [2 3; 1 -1]</li>
+                    </ul>
+                </li>
+                <li>Set up the constant matrix:
+                    <ul>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">MATRIX</span></li>
+                        <li>Select <span class="key-sequence">2:[B]</span></li>
+                        <li>Set dimensions to 2×1</li>
+                        <li>Enter constants: [7; 1]</li>
+                    </ul>
+                </li>
+                <li>Calculate the solution: [A]⁻¹[B]
+                    <ul>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">MATRIX</span> <span class="key-sequence">1:[A]</span></li>
+                        <li>Press <span class="key-sequence">x⁻¹</span></li>
+                        <li>Press <span class="key-sequence">×</span></li>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">MATRIX</span> <span class="key-sequence">2:[B]</span></li>
+                        <li>Press <span class="key-sequence">ENTER</span></li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="calculator-screen">
+                [A]⁻¹[B]<br>
+                [[2]<br>
+                 [1]]
+            </div>
+            
+            <div class="solution-box">
+                <strong>Solution:</strong> x = 2, y = 1. You can verify by substituting back into both equations.
+            </div>
+        </div>
+
+        <h2>Polynomial Root Finder</h2>
+        
+        <p>For higher-degree polynomials, use the polynomial root finder:</p>
+
+        <div class="exercise">
+            <h4>Exercise 5.5: Polynomial Roots</h4>
+            <p>Find all roots of the polynomial x⁴ - 5x² + 4:</p>
+            
+            <ol>
+                <li>Press <span class="key-sequence">MATH</span></li>
+                <li>Select <span class="key-sequence">A:PolySmlt</span></li>
+                <li>Select <span class="key-sequence">1:Poly Root Finder</span></li>
+                <li>Set degree to 4</li>
+                <li>Enter coefficients: 1, 0, -5, 0, 4
+                    <ul>
+                        <li>a₄ = 1 (coefficient of x⁴)</li>
+                        <li>a₃ = 0 (coefficient of x³)</li>
+                        <li>a₂ = -5 (coefficient of x²)</li>
+                        <li>a₁ = 0 (coefficient of x)</li>
+                        <li>a₀ = 4 (constant term)</li>
+                    </ul>
+                </li>
+                <li>Press <span class="key-sequence">GRAPH</span> to solve</li>
+            </ol>
+            
+            <div class="calculator-screen">
+                ROOTS<br>
+                X₁ = -2<br>
+                X₂ = -1<br>
+                X₃ = 1<br>
+                X₄ = 2
+            </div>
+            
+            <div class="solution-box">
+                <strong>Roots:</strong> x = -2, -1, 1, 2. This polynomial factors as (x²-1)(x²-4) = (x-1)(x+1)(x-2)(x+2).
+            </div>
+        </div>
+
+        <h2>Solving Trigonometric Equations</h2>
+        
+        <p>Use graphing to solve trigonometric equations with multiple solutions:</p>
+
+        <div class="exercise">
+            <h4>Exercise 5.6: Trigonometric Equation</h4>
+            <p>Solve sin(x) = 0.5 for x in the interval [0, 2π]:</p>
+            
+            <ol>
+                <li>Enter Y₁ = sin(X) and Y₂ = 0.5</li>
+                <li>Set window: Xmin = 0, Xmax = 2π, Ymin = -1, Ymax = 1</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Find intersection points:
+                    <ul>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">TRACE</span></li>
+                        <li>Select <span class="key-sequence">5:intersect</span></li>
+                        <li>Find both intersection points</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="calculator-screen">
+                Intersection<br>
+                X=π/6    Y=.5<br>
+                <br>
+                Intersection<br>
+                X=5π/6    Y=.5
+            </div>
+            
+            <div class="solution-box">
+                <strong>Solutions:</strong> x = π/6 and x = 5π/6. In general, sin(x) = 0.5 has solutions x = π/6 + 2πn and x = 5π/6 + 2πn for any integer n.
+            </div>
+        </div>
+
+        <h2>Numerical Methods</h2>
+        
+        <p>For equations that can't be solved algebraically, use numerical methods:</p>
+
+        <div class="exercise">
+            <h4>Exercise 5.7: Numerical Solution</h4>
+            <p>Solve the equation x = cos(x) (this has no algebraic solution):</p>
+            
+            <ol>
+                <li>Rearrange to cos(x) - x = 0</li>
+                <li>Enter Y₁ = cos(X) - X</li>
+                <li>Set window: Xmin = 0, Xmax = 2, Ymin = -2, Ymax = 1</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Use the zero finder to locate the solution</li>
+            </ol>
+            
+            <div class="calculator-screen">
+                Zero<br>
+                X=.7390851332    Y=0
+            </div>
+            
+            <div class="method-comparison">
+                <strong>Method Comparison:</strong>
+                <ul>
+                    <li><strong>Graphical:</strong> Visual, good for understanding</li>
+                    <li><strong>Solver:</strong> Fast, good for single solutions</li>
+                    <li><strong>Polynomial Root Finder:</strong> Best for polynomials</li>
+                    <li><strong>Matrix Methods:</strong> Ideal for linear systems</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="further-reading">
+            <h2>Further Reading: Real-World Application</h2>
+            <h3>Optimization Problems in Business</h3>
+            <p>Solve a profit maximization problem using systems of equations, demonstrating how mathematics applies to business decision-making.</p>
+            
+            <h4>Background</h4>
+            <p>A company produces two products, A and B. The profit function is P(x,y) = 50x + 30y, where x and y are quantities produced. However, there are constraints:</p>
+            <ul>
+                <li>Production time: 2x + y ≤ 100 hours</li>
+                <li>Material constraint: x + 2y ≤ 80 units</li>
+                <li>Non-negativity: x ≥ 0, y ≥ 0</li>
+            </ul>
+
+            <h4>Mathematical Setup</h4>
+            <p>To find the optimal production levels, we need to solve the system of constraint equations at their intersection points and evaluate the profit function at each feasible corner point.</p>
+
+            <h4>Exercise</h4>
+            <p>Find the optimal production levels:</p>
+            
+            <ol>
+                <li><strong>Find intersection of constraints:</strong>
+                    <ul>
+                        <li>Solve: 2x + y = 100 and x + 2y = 80</li>
+                        <li>Use matrix method or substitution</li>
+                    </ul>
+                </li>
+                <li><strong>Set up the system:</strong>
+                    <ul>
+                        <li>2x + y = 100</li>
+                        <li>x + 2y = 80</li>
+                    </ul>
+                </li>
+                <li><strong>Solve using matrices:</strong>
+                    <ul>
+                        <li>Matrix A: [2 1; 1 2]</li>
+                        <li>Matrix B: [100; 80]</li>
+                        <li>Solution: [A]⁻¹[B]</li>
+                    </ul>
+                </li>
+                <li><strong>Calculate profit at optimal point:</strong>
+                    <ul>
+                        <li>P(40, 20) = 50(40) + 30(20) = 2600</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="calculator-screen">
+                [A]⁻¹[B]<br>
+                [[40]<br>
+                 [20]]
+            </div>
+            
+            <p><strong>Analysis Questions:</strong></p>
+            <ul>
+                <li>What is the maximum profit achievable?</li>
+                <li>How many units of each product should be produced?</li>
+                <li>Which constraint is binding (limiting production)?</li>
+            </ul>
+            
+            <p><strong>Extension:</strong> What happens to the optimal solution if the profit per unit of product A increases to $60? How would you modify the problem to find the new solution?</p>
+            
+            <div class="method-comparison">
+                <strong>Real-World Applications:</strong>
+                <ul>
+                    <li>Linear programming in operations research</li>
+                    <li>Resource allocation in manufacturing</li>
+                    <li>Portfolio optimization in finance</li>
+                    <li>Transportation and logistics planning</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="navigation">
+            <a href="lesson4.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="lesson6.html" class="nav-link">Next Lesson →</a>
+        </div>
+    </div>
+</body>
+</html>

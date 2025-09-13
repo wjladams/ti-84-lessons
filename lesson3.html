@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 3: Trigonometry - TI-84 CE Plus</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .calculator-screen {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+        .button {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 2px;
+            display: inline-block;
+        }
+        .exercise {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #3498db;
+        }
+        .further-reading {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #e74c3c;
+        }
+        .navigation {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .nav-link {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0 10px;
+        }
+        .nav-link:hover {
+            background-color: #2980b9;
+        }
+        .math {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+        .key-sequence {
+            background-color: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        .trig-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .trig-table th, .trig-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        .trig-table th {
+            background-color: #3498db;
+            color: white;
+        }
+        .unit-circle {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lesson 3: Trigonometric Functions and Identities</h1>
+        
+        <div class="navigation">
+            <a href="lesson2.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="lesson4.html" class="nav-link">Next Lesson →</a>
+        </div>
+
+        <h2>Learning Objectives</h2>
+        <p>By the end of this lesson, you will be able to:</p>
+        <ul>
+            <li>Evaluate trigonometric functions for any angle</li>
+            <li>Graph trigonometric functions and understand their properties</li>
+            <li>Use inverse trigonometric functions</li>
+            <li>Verify trigonometric identities</li>
+            <li>Solve trigonometric equations</li>
+        </ul>
+
+        <h2>Setting Up for Trigonometry</h2>
+        
+        <p>Before working with trigonometry, ensure your calculator is in the correct mode:</p>
+
+        <div class="exercise">
+            <h4>Exercise 3.1: Mode Setup</h4>
+            <ol>
+                <li>Press <span class="key-sequence">MODE</span></li>
+                <li>Set Angle to <strong>RADIAN</strong> (for most calculus work) or <strong>DEGREE</strong> (for basic trigonometry)</li>
+                <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">QUIT</span></li>
+                <li>Check your setting by calculating sin(90°) or sin(π/2):
+                    <div class="calculator-screen">
+                        sin(90)<br>1<br>
+                        (in degree mode)
+                    </div>
+                </li>
+            </ol>
+        </div>
+
+        <h2>Evaluating Trigonometric Functions</h2>
+        
+        <p>Let's practice evaluating trigonometric functions for common angles:</p>
+
+        <div class="exercise">
+            <h4>Exercise 3.2: Basic Trigonometric Values</h4>
+            <p>Set your calculator to degree mode and evaluate the following:</p>
+            
+            <table class="trig-table">
+                <tr>
+                    <th>Angle</th>
+                    <th>sin(θ)</th>
+                    <th>cos(θ)</th>
+                    <th>tan(θ)</th>
+                </tr>
+                <tr>
+                    <td>0°</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>30°</td>
+                    <td>0.5</td>
+                    <td>√3/2 ≈ 0.866</td>
+                    <td>√3/3 ≈ 0.577</td>
+                </tr>
+                <tr>
+                    <td>45°</td>
+                    <td>√2/2 ≈ 0.707</td>
+                    <td>√2/2 ≈ 0.707</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>60°</td>
+                    <td>√3/2 ≈ 0.866</td>
+                    <td>0.5</td>
+                    <td>√3 ≈ 1.732</td>
+                </tr>
+                <tr>
+                    <td>90°</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>undefined</td>
+                </tr>
+            </table>
+            
+            <p>Verify these values using your calculator:</p>
+            <div class="calculator-screen">
+                sin(30)<br>.5<br>
+                cos(45)<br>.7071067812<br>
+                tan(60)<br>1.732050808
+            </div>
+        </div>
+
+        <h2>Graphing Trigonometric Functions</h2>
+        
+        <p>Graphing trigonometric functions helps visualize their periodic nature:</p>
+
+        <div class="exercise">
+            <h4>Exercise 3.3: Graphing Sine and Cosine</h4>
+            <ol>
+                <li>Set your calculator to radian mode</li>
+                <li>Enter these functions in the Y= editor:
+                    <ul>
+                        <li>Y₁ = sin(x)</li>
+                        <li>Y₂ = cos(x)</li>
+                        <li>Y₃ = sin(2x)</li>
+                    </ul>
+                </li>
+                <li>Set the window for a good trigonometric view:
+                    <ul>
+                        <li>Press <span class="key-sequence">ZOOM</span> <span class="key-sequence">7</span> (ZTrig)</li>
+                    </ul>
+                </li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+            </ol>
+            
+            <div class="unit-circle">
+                <strong>Observations:</strong>
+                <ul>
+                    <li>Both sin(x) and cos(x) have period 2π</li>
+                    <li>sin(2x) has period π (half the period of sin(x))</li>
+                    <li>sin(x) starts at (0,0) and goes up</li>
+                    <li>cos(x) starts at (0,1) and goes down</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Inverse Trigonometric Functions</h2>
+        
+        <p>Inverse trigonometric functions help you find angles when you know the ratio:</p>
+
+        <div class="exercise">
+            <h4>Exercise 3.4: Using Inverse Functions</h4>
+            <p>Find the angle θ for the following ratios:</p>
+            
+            <ol>
+                <li>If sin(θ) = 0.5, find θ:
+                    <div class="calculator-screen">
+                        sin⁻¹(.5)<br>30<br>
+                        (in degree mode)
+                    </div>
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">2nd</span> <span class="key-sequence">SIN</span> <span class="key-sequence">.5</span> <span class="key-sequence">)</span> <span class="key-sequence">ENTER</span></p>
+                </li>
+                <li>If cos(θ) = -0.866, find θ:
+                    <div class="calculator-screen">
+                        cos⁻¹(-.866)<br>150<br>
+                        (in degree mode)
+                    </div>
+                </li>
+                <li>If tan(θ) = 1, find θ:
+                    <div class="calculator-screen">
+                        tan⁻¹(1)<br>45<br>
+                        (in degree mode)
+                    </div>
+                </li>
+            </ol>
+            
+            <p><strong>Important:</strong> Remember that inverse trigonometric functions have restricted ranges to ensure they are functions.</p>
+        </div>
+
+        <h2>Trigonometric Identities</h2>
+        
+        <p>Use your calculator to verify fundamental trigonometric identities:</p>
+
+        <div class="exercise">
+            <h4>Exercise 3.5: Verifying Identities</h4>
+            <p>Verify these identities by calculating both sides for θ = 30°:</p>
+            
+            <ol>
+                <li><strong>Pythagorean Identity:</strong> sin²(θ) + cos²(θ) = 1
+                    <div class="calculator-screen">
+                        sin(30)^2+cos(30)^2<br>1
+                    </div>
+                </li>
+                <li><strong>Double Angle Identity:</strong> sin(2θ) = 2sin(θ)cos(θ)
+                    <div class="calculator-screen">
+                        sin(60)<br>.8660254038<br>
+                        2*sin(30)*cos(30)<br>.8660254038
+                    </div>
+                </li>
+                <li><strong>Sum Identity:</strong> sin(θ + 45°) = sin(θ)cos(45°) + cos(θ)sin(45°)
+                    <div class="calculator-screen">
+                        sin(75)<br>.9659258263<br>
+                        sin(30)*cos(45)+cos(30)*sin(45)<br>.9659258263
+                    </div>
+                </li>
+            </ol>
+        </div>
+
+        <h2>Solving Trigonometric Equations</h2>
+        
+        <p>Use graphing to solve trigonometric equations:</p>
+
+        <div class="exercise">
+            <h4>Exercise 3.6: Solving Equations Graphically</h4>
+            <p>Solve sin(x) = 0.5 for x in the interval [0, 2π]:</p>
+            
+            <ol>
+                <li>Enter Y₁ = sin(x) and Y₂ = 0.5 in the Y= editor</li>
+                <li>Set window: Xmin = 0, Xmax = 2π, Ymin = -1, Ymax = 1</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Find intersection points:
+                    <ul>
+                        <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">TRACE</span></li>
+                        <li>Select <span class="key-sequence">5:intersect</span></li>
+                        <li>Select first curve (Y₁), second curve (Y₂)</li>
+                        <li>Guess near the intersection point</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="calculator-screen">
+                Intersection<br>
+                X=π/6    Y=.5<br>
+                (first solution)
+            </div>
+            
+            <p>You should find two solutions: x = π/6 and x = 5π/6</p>
+        </div>
+
+        <h2>Advanced Trigonometric Functions</h2>
+        
+        <p>Explore secant, cosecant, and cotangent functions:</p>
+
+        <div class="exercise">
+            <h4>Exercise 3.7: Reciprocal Functions</h4>
+            <p>Graph the reciprocal trigonometric functions:</p>
+            
+            <ol>
+                <li>Enter these functions:
+                    <ul>
+                        <li>Y₁ = 1/sin(x) (csc(x))</li>
+                        <li>Y₂ = 1/cos(x) (sec(x))</li>
+                        <li>Y₃ = 1/tan(x) (cot(x))</li>
+                    </ul>
+                </li>
+                <li>Use ZTrig window</li>
+                <li>Press <span class="key-sequence">GRAPH</span></li>
+                <li>Notice the vertical asymptotes where the original functions equal zero</li>
+            </ol>
+            
+            <div class="unit-circle">
+                <strong>Key Observations:</strong>
+                <ul>
+                    <li>csc(x) has asymptotes where sin(x) = 0 (x = 0, π, 2π, ...)</li>
+                    <li>sec(x) has asymptotes where cos(x) = 0 (x = π/2, 3π/2, ...)</li>
+                    <li>cot(x) has asymptotes where tan(x) = 0 (x = 0, π, 2π, ...)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="further-reading">
+            <h2>Further Reading: Real-World Application</h2>
+            <h3>Ferris Wheel Motion Analysis</h3>
+            <p>Model the height of a passenger on a Ferris wheel using trigonometric functions, demonstrating periodic motion in real life.</p>
+            
+            <h4>Background</h4>
+            <p>A Ferris wheel with radius 25 meters rotates at 2 revolutions per minute. A passenger starts at the bottom of the wheel.</p>
+            
+            <h4>Mathematical Model</h4>
+            <p>The height h(t) of the passenger at time t (in minutes) is:</p>
+            <p><span class="math">h(t) = 25 + 25sin(4πt - π/2)</span></p>
+            <p>Where:
+                <ul>
+                    <li>25 is the radius (center height above ground)</li>
+                    <li>4π is the angular frequency (2 rev/min × 2π rad/rev)</li>
+                    <li>-π/2 shifts the function so it starts at the bottom</li>
+                </ul>
+            </p>
+
+            <h4>Exercise</h4>
+            <ol>
+                <li>Enter the height function: Y₁ = 25 + 25sin(4πX - π/2)</li>
+                <li>Set window: Xmin = 0, Xmax = 2, Ymin = 0, Ymax = 50</li>
+                <li>Graph the function</li>
+                <li>Use trace to find:
+                    <ul>
+                        <li>Maximum height (top of wheel)</li>
+                        <li>Minimum height (bottom of wheel)</li>
+                        <li>Time for one complete revolution</li>
+                        <li>Height after 30 seconds</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="calculator-screen">
+                Maximum<br>
+                X=.5    Y=50<br>
+                (at top of wheel)
+            </div>
+            
+            <p><strong>Analysis Questions:</strong></p>
+            <ul>
+                <li>What is the period of the motion?</li>
+                <li>At what times is the passenger at maximum height?</li>
+                <li>How fast is the passenger moving vertically at t = 0.25 minutes?</li>
+            </ul>
+            
+            <p><strong>Extension:</strong> Modify the function to model a passenger who starts at the 3 o'clock position instead of the bottom. How does this change the equation?</p>
+        </div>
+
+        <div class="navigation">
+            <a href="lesson2.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="lesson4.html" class="nav-link">Next Lesson →</a>
+        </div>
+    </div>
+</body>
+</html>

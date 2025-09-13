@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 1: Basic Operations - TI-84 CE Plus</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .calculator-screen {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+        .button {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 2px;
+            display: inline-block;
+        }
+        .exercise {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #3498db;
+        }
+        .further-reading {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #e74c3c;
+        }
+        .navigation {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .nav-link {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0 10px;
+        }
+        .nav-link:hover {
+            background-color: #2980b9;
+        }
+        .math {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+        .key-sequence {
+            background-color: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lesson 1: Basic Operations and Functions</h1>
+        
+        <div class="navigation">
+            <a href="index.html" class="nav-link">← Back to Home</a>
+            <a href="lesson2.html" class="nav-link">Next Lesson →</a>
+        </div>
+
+        <h2>Learning Objectives</h2>
+        <p>By the end of this lesson, you will be able to:</p>
+        <ul>
+            <li>Navigate the TI-84 CE Plus interface confidently</li>
+            <li>Perform basic arithmetic operations efficiently</li>
+            <li>Use built-in mathematical functions</li>
+            <li>Store and recall variables</li>
+            <li>Set up your calculator for optimal use</li>
+        </ul>
+
+        <h2>Getting Started: Calculator Setup</h2>
+        
+        <h3>Initial Setup</h3>
+        <p>Before we begin, let's configure your calculator for optimal performance:</p>
+        
+        <div class="exercise">
+            <h4>Exercise 1.1: Basic Settings</h4>
+            <ol>
+                <li>Press <span class="key-sequence">MODE</span> to access the mode menu</li>
+                <li>Set the following options:
+                    <ul>
+                        <li>Angle: <strong>RADIAN</strong> (for trigonometry work)</li>
+                        <li>Func: <strong>FUNC</strong> (function graphing mode)</li>
+                        <li>Real: <strong>a+bi</strong> (complex number support)</li>
+                        <li>Float: <strong>3</strong> (3 decimal places)</li>
+                    </ul>
+                </li>
+                <li>Press <span class="key-sequence">2nd</span> then <span class="key-sequence">QUIT</span> to return to the home screen</li>
+            </ol>
+        </div>
+
+        <h2>Basic Arithmetic Operations</h2>
+        
+        <p>The TI-84 CE Plus handles arithmetic operations in the order of operations (PEMDAS). Let's practice some basic calculations:</p>
+
+        <div class="exercise">
+            <h4>Exercise 1.2: Arithmetic Practice</h4>
+            <p>Calculate the following expressions. Use parentheses to ensure correct order of operations:</p>
+            
+            <ol>
+                <li><span class="math">2 + 3 × 4</span>
+                    <div class="calculator-screen">2+3*4<br>14</div>
+                </li>
+                <li><span class="math">(2 + 3) × 4</span>
+                    <div class="calculator-screen">(2+3)*4<br>20</div>
+                </li>
+                <li><span class="math">15 ÷ 3 + 2²</span>
+                    <div class="calculator-screen">15/3+2^2<br>9</div>
+                </li>
+                <li><span class="math">√(16 + 9)</span>
+                    <div class="calculator-screen">√(16+9)<br>5</div>
+                </li>
+            </ol>
+        </div>
+
+        <h2>Mathematical Functions</h2>
+        
+        <p>Your calculator has many built-in mathematical functions. Let's explore the most commonly used ones:</p>
+
+        <div class="exercise">
+            <h4>Exercise 1.3: Function Practice</h4>
+            <p>Calculate the following using the appropriate function keys:</p>
+            
+            <ol>
+                <li><span class="math">sin(π/6)</span>
+                    <div class="calculator-screen">sin(π/6)<br>.5</div>
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">SIN</span> <span class="key-sequence">2nd</span> <span class="key-sequence">π</span> <span class="key-sequence">÷</span> <span class="key-sequence">6</span> <span class="key-sequence">)</span> <span class="key-sequence">ENTER</span></p>
+                </li>
+                <li><span class="math">ln(e²)</span>
+                    <div class="calculator-screen">ln(e^2)<br>2</div>
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">LN</span> <span class="key-sequence">2nd</span> <span class="key-sequence">e^x</span> <span class="key-sequence">2</span> <span class="key-sequence">)</span> <span class="key-sequence">ENTER</span></p>
+                </li>
+                <li><span class="math">|−15|</span>
+                    <div class="calculator-screen">abs(-15)<br>15</div>
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">MATH</span> <span class="key-sequence">→</span> <span class="key-sequence">1</span> <span class="key-sequence">(-)</span> <span class="key-sequence">15</span> <span class="key-sequence">)</span> <span class="key-sequence">ENTER</span></p>
+                </li>
+            </ol>
+        </div>
+
+        <h2>Storing and Recalling Variables</h2>
+        
+        <p>Variables allow you to store values for later use. This is especially useful for repeated calculations:</p>
+
+        <div class="exercise">
+            <h4>Exercise 1.4: Variable Storage</h4>
+            <ol>
+                <li>Store the value 3.14159 in variable A:
+                    <div class="calculator-screen">3.14159→A<br>3.14159</div>
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">3.14159</span> <span class="key-sequence">STO→</span> <span class="key-sequence">ALPHA</span> <span class="key-sequence">A</span> <span class="key-sequence">ENTER</span></p>
+                </li>
+                <li>Calculate the area of a circle with radius 5:
+                    <div class="calculator-screen">A*5^2<br>78.540</div>
+                </li>
+                <li>Recall the stored value:
+                    <div class="calculator-screen">A<br>3.14159</div>
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">ALPHA</span> <span class="key-sequence">A</span> <span class="key-sequence">ENTER</span></p>
+                </li>
+            </ol>
+        </div>
+
+        <h2>Memory Management</h2>
+        
+        <p>Understanding your calculator's memory helps you work more efficiently:</p>
+
+        <div class="exercise">
+            <h4>Exercise 1.5: Memory Operations</h4>
+            <ol>
+                <li>Clear all variables:
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">2nd</span> <span class="key-sequence">+</span> <span class="key-sequence">7</span> <span class="key-sequence">1</span> <span class="key-sequence">2</span> <span class="key-sequence">ENTER</span></p>
+                </li>
+                <li>Clear the home screen:
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">CLEAR</span></p>
+                </li>
+                <li>Access the memory menu:
+                    <p><strong>Key sequence:</strong> <span class="key-sequence">2nd</span> <span class="key-sequence">+</span></p>
+                </li>
+            </ol>
+        </div>
+
+        <h2>Error Handling</h2>
+        
+        <p>When you encounter errors, here's how to handle them:</p>
+
+        <div class="exercise">
+            <h4>Exercise 1.6: Error Recovery</h4>
+            <ol>
+                <li>Try dividing by zero: <span class="math">5 ÷ 0</span>
+                    <div class="calculator-screen">5/0<br>ERR:DIVIDE BY 0<br>1:Quit 2:Goto</div>
+                </li>
+                <li>Press <span class="key-sequence">1</span> to quit and return to the home screen</li>
+                <li>Use <span class="key-sequence">2nd</span> <span class="key-sequence">ENTRY</span> to recall the last expression for editing</li>
+            </ol>
+        </div>
+
+        <div class="further-reading">
+            <h2>Further Reading: Real-World Application</h2>
+            <h3>Compound Interest Calculator</h3>
+            <p>Create a simple compound interest calculator using variables. This demonstrates how to use your calculator for financial calculations.</p>
+            
+            <h4>Background</h4>
+            <p>The compound interest formula is: <span class="math">A = P(1 + r/n)^(nt)</span></p>
+            <p>Where:
+                <ul>
+                    <li>A = final amount</li>
+                    <li>P = principal (initial amount)</li>
+                    <li>r = annual interest rate (as decimal)</li>
+                    <li>n = number of times interest is compounded per year</li>
+                    <li>t = time in years</li>
+                </ul>
+            </p>
+
+            <h4>Exercise</h4>
+            <p>Calculate how much $1,000 will grow to in 5 years at 4% annual interest, compounded monthly:</p>
+            
+            <ol>
+                <li>Store the values:
+                    <div class="calculator-screen">
+                        1000→P<br>1000<br>
+                        .04→R<br>.04<br>
+                        12→N<br>12<br>
+                        5→T<br>5
+                    </div>
+                </li>
+                <li>Calculate the final amount:
+                    <div class="calculator-screen">P*(1+R/N)^(N*T)<br>1220.19</div>
+                </li>
+            </ol>
+            
+            <p><strong>Try this:</strong> How much would you need to invest today to have $2,000 in 3 years at 3.5% interest, compounded quarterly?</p>
+        </div>
+
+        <div class="navigation">
+            <a href="index.html" class="nav-link">← Back to Home</a>
+            <a href="lesson2.html" class="nav-link">Next Lesson →</a>
+        </div>
+    </div>
+</body>
+</html>

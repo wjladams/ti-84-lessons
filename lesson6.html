@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 6: Statistics & Regression - TI-84 CE Plus</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .calculator-screen {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+        .button {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 2px;
+            display: inline-block;
+        }
+        .exercise {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #3498db;
+        }
+        .further-reading {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #e74c3c;
+        }
+        .navigation {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .nav-link {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0 10px;
+        }
+        .nav-link:hover {
+            background-color: #2980b9;
+        }
+        .math {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+        .key-sequence {
+            background-color: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        .stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .stats-table th, .stats-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        .stats-table th {
+            background-color: #3498db;
+            color: white;
+        }
+        .data-set {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 10px 0;
+        }
+        .regression-info {
+            background-color: #d1ecf1;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #17a2b8;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lesson 6: Statistical Analysis and Regression</h1>
+        
+        <div class="navigation">
+            <a href="lesson5.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+        </div>
+
+        <h2>Learning Objectives</h2>
+        <p>By the end of this lesson, you will be able to:</p>
+        <ul>
+            <li>Enter and organize data in lists</li>
+            <li>Calculate descriptive statistics</li>
+            <li>Create scatter plots and analyze correlations</li>
+            <li>Perform linear and non-linear regression</li>
+            <li>Make predictions using regression models</li>
+        </ul>
+
+        <h2>Entering and Organizing Data</h2>
+        
+        <p>The STAT editor allows you to enter and organize data for statistical analysis:</p>
+
+        <div class="exercise">
+            <h4>Exercise 6.1: Data Entry</h4>
+            <p>Enter the following test scores data:</p>
+            
+            <div class="data-set">
+                <strong>Test Scores:</strong> 85, 92, 78, 96, 88, 91, 83, 89, 94, 87
+            </div>
+            
+            <ol>
+                <li>Press <span class="key-sequence">STAT</span> <span class="key-sequence">1:Edit</span></li>
+                <li>Clear any existing data by highlighting L₁ and pressing <span class="key-sequence">CLEAR</span> <span class="key-sequence">ENTER</span></li>
+                <li>Enter the test scores in L₁:
+                    <ul>
+                        <li>Type 85 and press <span class="key-sequence">ENTER</span></li>
+                        <li>Continue entering all 10 scores</li>
+                    </ul>
+                </li>
+                <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">QUIT</span> to return to home screen</li>
+            </ol>
+            
+            <div class="calculator-screen">
+                L₁    L₂    L₃<br>
+                85<br>
+                92<br>
+                78<br>
+                96<br>
+                88<br>
+                91<br>
+                83<br>
+                89<br>
+                94<br>
+                87
+            </div>
+        </div>
+
+        <h2>Descriptive Statistics</h2>
+        
+        <p>Calculate measures of center and spread for your data:</p>
+
+        <div class="exercise">
+            <h4>Exercise 6.2: One-Variable Statistics</h4>
+            <p>Calculate descriptive statistics for the test scores:</p>
+            
+            <ol>
+                <li>Press <span class="key-sequence">STAT</span></li>
+                <li>Use arrow keys to highlight <span class="key-sequence">CALC</span></li>
+                <li>Select <span class="key-sequence">1:1-Var Stats</span></li>
+                <li>Enter L₁ when prompted for List:</li>
+                <li>Press <span class="key-sequence">ENTER</span></li>
+            </ol>
+            
+            <div class="calculator-screen">
+                1-Var Stats<br>
+                x̄=88.3<br>
+                Σx=883<br>
+                Σx²=78315<br>
+                Sx=5.316<br>
+                σx=5.05<br>
+                n=10<br>
+                minX=78<br>
+                Q₁=85.5<br>
+                Med=88.5<br>
+                Q₃=91.5<br>
+                maxX=96
+            </div>
+            
+            <table class="stats-table">
+                <tr>
+                    <th>Statistic</th>
+                    <th>Value</th>
+                    <th>Meaning</th>
+                </tr>
+                <tr>
+                    <td>x̄ (mean)</td>
+                    <td>88.3</td>
+                    <td>Average score</td>
+                </tr>
+                <tr>
+                    <td>Sx (sample std dev)</td>
+                    <td>5.316</td>
+                    <td>Spread of scores</td>
+                </tr>
+                <tr>
+                    <td>Med (median)</td>
+                    <td>88.5</td>
+                    <td>Middle value</td>
+                </tr>
+                <tr>
+                    <td>Q₁, Q₃</td>
+                    <td>85.5, 91.5</td>
+                    <td>First and third quartiles</td>
+                </tr>
+            </table>
+        </div>
+
+        <h2>Creating Scatter Plots</h2>
+        
+        <p>Visualize relationships between two variables using scatter plots:</p>
+
+        <div class="exercise">
+            <h4>Exercise 6.3: Scatter Plot Creation</h4>
+            <p>Create a scatter plot for study hours vs. test scores:</p>
+            
+            <div class="data-set">
+                <strong>Study Hours (L₁):</strong> 2, 4, 1, 6, 3, 5, 2, 4, 7, 3<br>
+                <strong>Test Scores (L₂):</strong> 75, 85, 65, 95, 80, 90, 70, 88, 98, 82
+            </div>
+            
+            <ol>
+                <li>Enter study hours in L₁ and test scores in L₂</li>
+                <li>Press <span class="key-sequence">2nd</span> <span class="key-sequence">Y=</span> to access STAT PLOT</li>
+                <li>Select <span class="key-sequence">1:Plot1</span> and turn it on</li>
+                <li>Set Type to scatter plot (first option)</li>
+                <li>Set Xlist to L₁ and Ylist to L₂</li>
+                <li>Press <span class="key-sequence">ZOOM</span> <span class="key-sequence">9:ZoomStat</span></li>
+            </ol>
+            
+            <div class="regression-info">
+                <strong>Observation:</strong> The points appear to follow a roughly linear pattern, suggesting a positive correlation between study hours and test scores.
+            </div>
+        </div>
+
+        <h2>Linear Regression</h2>
+        
+        <p>Find the best-fit line for your data and make predictions:</p>
+
+        <div class="exercise">
+            <h4>Exercise 6.4: Linear Regression</h4>
+            <p>Find the linear regression equation for the study hours vs. test scores data:</p>
+            
+            <ol>
+                <li>Press <span class="key-sequence">STAT</span></li>
+                <li>Use arrow keys to highlight <span class="key-sequence">CALC</span></li>
+                <li>Select <span class="key-sequence">4:LinReg(ax+b)</span></li>
+                <li>Enter: LinReg(ax+b) L₁,L₂</li>
+                <li>Press <span class="key-sequence">ENTER</span></li>
+            </ol>
+            
+            <div class="calculator-screen">
+                LinReg<br>
+                y=ax+b<br>
+                a=4.8<br>
+                b=66.2<br>
+                r²=.95<br>
+                r=.97
+            </div>
+            
+            <div class="regression-info">
+                <strong>Regression Equation:</strong> y = 4.8x + 66.2<br>
+                <strong>Interpretation:</strong>
+                <ul>
+                    <li>Slope (a = 4.8): For each additional hour of study, test score increases by 4.8 points</li>
+                    <li>Y-intercept (b = 66.2): A student who studies 0 hours would score about 66.2</li>
+                    <li>Correlation coefficient (r = 0.97): Strong positive correlation</li>
+                    <li>R² = 0.95: 95% of the variation in test scores is explained by study hours</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Making Predictions</h2>
+        
+        <p>Use your regression equation to make predictions:</p>
+
+        <div class="exercise">
+            <h4>Exercise 6.5: Prediction and Extrapolation</h4>
+            <p>Using the regression equation y = 4.8x + 66.2:</p>
+            
+            <ol>
+                <li><strong>Interpolation:</strong> Predict score for 3.5 hours of study:
+                    <div class="calculator-screen">
+                        4.8*3.5+66.2<br>83
+                    </div>
+                </li>
+                <li><strong>Extrapolation:</strong> Predict score for 8 hours of study:
+                    <div class="calculator-screen">
+                        4.8*8+66.2<br>104.6
+                    </div>
+                </li>
+                <li><strong>Reverse prediction:</strong> How many hours needed for a score of 90?
+                    <div class="calculator-screen">
+                        (90-66.2)/4.8<br>4.96
+                    </div>
+                </li>
+            </ol>
+            
+            <div class="regression-info">
+                <strong>Caution:</strong> Extrapolation beyond the data range (8 hours) may not be reliable. The model assumes the linear relationship continues, which may not be true for extreme values.
+            </div>
+        </div>
+
+        <h2>Non-Linear Regression</h2>
+        
+        <p>Sometimes data follows non-linear patterns. Try different regression models:</p>
+
+        <div class="exercise">
+            <h4>Exercise 6.6: Quadratic Regression</h4>
+            <p>For data that shows a curved pattern, try quadratic regression:</p>
+            
+            <div class="data-set">
+                <strong>Time (L₁):</strong> 0, 1, 2, 3, 4, 5<br>
+                <strong>Height (L₂):</strong> 0, 15, 28, 39, 48, 55
+            </div>
+            
+            <ol>
+                <li>Enter the data in L₁ and L₂</li>
+                <li>Create a scatter plot to see the curved pattern</li>
+                <li>Press <span class="key-sequence">STAT</span> <span class="key-sequence">CALC</span></li>
+                <li>Select <span class="key-sequence">5:QuadReg</span></li>
+                <li>Enter: QuadReg L₁,L₂</li>
+                <li>Press <span class="key-sequence">ENTER</span></li>
+            </ol>
+            
+            <div class="calculator-screen">
+                QuadReg<br>
+                y=ax²+bx+c<br>
+                a=-2.5<br>
+                b=17.5<br>
+                c=0<br>
+                R²=1
+            </div>
+            
+            <div class="regression-info">
+                <strong>Quadratic Equation:</strong> y = -2.5x² + 17.5x<br>
+                <strong>Perfect fit:</strong> R² = 1 indicates the quadratic model perfectly fits the data. This suggests the data represents a projectile motion or similar quadratic relationship.
+            </div>
+        </div>
+
+        <h2>Statistical Tests</h2>
+        
+        <p>Perform basic statistical tests to analyze your data:</p>
+
+        <div class="exercise">
+            <h4>Exercise 6.7: Two-Sample t-Test</h4>
+            <p>Compare two groups of test scores to see if there's a significant difference:</p>
+            
+            <div class="data-set">
+                <strong>Group A (L₁):</strong> 85, 92, 78, 96, 88<br>
+                <strong>Group B (L₂):</strong> 82, 89, 75, 91, 85
+            </div>
+            
+            <ol>
+                <li>Enter the data in L₁ and L₂</li>
+                <li>Press <span class="key-sequence">STAT</span> <span class="key-sequence">TESTS</span></li>
+                <li>Select <span class="key-sequence">4:2-SampTTest</span></li>
+                <li>Set Data to Stats</li>
+                <li>Enter statistics for both groups</li>
+                <li>Select appropriate alternative hypothesis</li>
+                <li>Press <span class="key-sequence">ENTER</span></li>
+            </ol>
+            
+            <div class="calculator-screen">
+                2-SampTTest<br>
+                t=1.23<br>
+                p=.25<br>
+                df=8<br>
+                x̄₁=87.8<br>
+                x̄₂=84.4
+            </div>
+            
+            <div class="regression-info">
+                <strong>Interpretation:</strong> With p = 0.25 > 0.05, we fail to reject the null hypothesis. There is not sufficient evidence to conclude that the two groups have significantly different means.
+            </div>
+        </div>
+
+        <div class="further-reading">
+            <h2>Further Reading: Real-World Application</h2>
+            <h3>Climate Data Analysis</h3>
+            <p>Analyze temperature trends over time using regression analysis, demonstrating how statistics helps us understand climate patterns.</p>
+            
+            <h4>Background</h4>
+            <p>Climate scientists use statistical analysis to identify trends in temperature data. Let's analyze a simplified dataset representing average annual temperatures over 20 years.</p>
+            
+            <h4>Dataset</h4>
+            <div class="data-set">
+                <strong>Year (L₁):</strong> 2000, 2001, 2002, ..., 2019<br>
+                <strong>Temperature °C (L₂):</strong> 14.2, 14.5, 14.1, 14.8, 14.3, 14.9, 14.6, 15.1, 14.7, 15.0, 14.8, 15.2, 14.9, 15.3, 15.1, 15.4, 15.2, 15.6, 15.3, 15.5
+            </div>
+
+            <h4>Exercise</h4>
+            <p>Analyze the temperature trend:</p>
+            
+            <ol>
+                <li><strong>Enter the data:</strong> Years in L₁, temperatures in L₂</li>
+                <li><strong>Create scatter plot:</strong> Visualize the temperature trend</li>
+                <li><strong>Perform linear regression:</strong> Find the trend line</li>
+                <li><strong>Calculate statistics:</strong> Get correlation coefficient and R²</li>
+                <li><strong>Make predictions:</strong> Predict temperature for 2025</li>
+            </ol>
+            
+            <div class="calculator-screen">
+                LinReg<br>
+                y=ax+b<br>
+                a=.065<br>
+                b=-115.8<br>
+                r²=.89<br>
+                r=.94
+            </div>
+            
+            <div class="regression-info">
+                <strong>Analysis Results:</strong>
+                <ul>
+                    <li><strong>Trend:</strong> Temperature increases by 0.065°C per year</li>
+                    <li><strong>Correlation:</strong> Strong positive correlation (r = 0.94)</li>
+                    <li><strong>Model fit:</strong> 89% of temperature variation explained by time</li>
+                    <li><strong>Prediction for 2025:</strong> 15.8°C (using x = 2025 in the equation)</li>
+                </ul>
+            </div>
+            
+            <p><strong>Statistical Significance:</strong></p>
+            <ul>
+                <li>Perform a t-test to determine if the slope is significantly different from zero</li>
+                <li>Calculate confidence intervals for predictions</li>
+                <li>Consider the limitations of extrapolation beyond the data range</li>
+            </ul>
+            
+            <p><strong>Real-World Implications:</strong></p>
+            <ul>
+                <li>Climate scientists use similar methods to analyze global temperature trends</li>
+                <li>Statistical models help predict future climate scenarios</li>
+                <li>Understanding uncertainty in predictions is crucial for policy decisions</li>
+            </ul>
+            
+            <p><strong>Extension Questions:</strong></p>
+            <ul>
+                <li>How would you modify the analysis to account for seasonal variations?</li>
+                <li>What other factors might influence temperature trends?</li>
+                <li>How confident can we be in predictions 10 years into the future?</li>
+            </ul>
+        </div>
+
+        <div class="navigation">
+            <a href="lesson5.html" class="nav-link">← Previous Lesson</a>
+            <a href="index.html" class="nav-link">Home</a>
+        </div>
+    </div>
+</body>
+</html>
